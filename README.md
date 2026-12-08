@@ -97,10 +97,14 @@ Just open `model-tester.html` in any browser. No server, no build, no install.
 
 ```
 ai-model-tester/
-├── model-tester.html   # the entire tool — HTML + CSS + JS in one file
+├── index.html          # the tool (root entry for GitHub Pages)
+├── model-tester.html   # the same tool under its descriptive name
 ├── README.md           # this file
 └── LICENSE             # MIT license
 ```
+
+> `index.html` and `model-tester.html` are identical — `index.html` exists so the tool loads at the
+> GitHub Pages root URL (https://ibrahim404-cyber.github.io/ai-model-tester/).
 
 ## 🔒 Privacy
 
